@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Nova Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="cart.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar container">
+            <a class="logo" href="index.html"><span class="logo-mark">N</span> Nova<span class="accent">Store</span></a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html" class="active" aria-current="page">Cart <span id="cart-count">0</span></a>
+                <a href="checkout.html">Checkout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-heading">
+            <h1>Shopping cart</h1>
+            <p>Review your items before checkout.</p>
+        </div>
+        <div class="two-columns">
+            <section class="panel">
+                <h2>Your items</h2>
+                <div id="cart-items"></div>
+                <a href="products.html" class="text-link">Continue shopping</a>
+            </section>
+            <aside class="panel summary">
+                <h2>Order summary</h2>
+                <div class="summary-line"><span>Total</span><strong id="cart-total">Rs. 0.00</strong></div>
+                <a href="checkout.html" id="checkout-link" class="button full-width">Proceed to checkout</a>
+                <p class="small muted" id="empty-cart-note"></p>
+            </aside>
+        </div>
+    </main>
+    <footer><div class="container">© 2026 Nova Store</div></footer>
+</body>
+</html>

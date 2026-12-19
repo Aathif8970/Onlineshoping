@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Nova Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="products.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar container">
+            <a class="logo" href="index.html"><span class="logo-mark">N</span> Nova<span class="accent">Store</span></a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active" aria-current="page">Products</a>
+                <a href="cart.html">Cart <span id="cart-count">0</span></a>
+                <a href="checkout.html">Checkout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-heading">
+            <h1>All products</h1>
+            <p>Find something you love.</p>
+        </div>
+        <div class="filters">
+            <label>Search products
+                <input type="search" id="search" oninput="filterProducts()" disabled placeholder="Search by product name">
+            </label>
+            <label>Category
+                <select id="category" onchange="filterProducts()" disabled><option value="">All categories</option></select>
+            </label>
+            <label>Sort by price
+                <select id="sort" onchange="filterProducts()" disabled>
+                    <option value="">Default</option>
+                    <option value="low">Low to high</option>
+                    <option value="high">High to low</option>
+                </select>
+            </label>
+        </div>
+        <p id="product-message" class="message" role="status">Loading products...</p>
+        <div id="product-list" class="product-grid"></div>
+    </main>
+    <footer><div class="container">© 2026 Nova Store</div></footer>
+</body>
+</html>
